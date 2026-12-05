@@ -1,0 +1,16 @@
+# Local learning material: retained on this computer, excluded from GitHub.
+lessons/
+
+# Local Python environment and caches.
+.venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+
+# Downloaded data and generated runs. The public chart is in assets/.
+data/
+
+# Editor and operating-system files.
+.vscode/
+.DS_Store
+Thumbs.db
